@@ -1,0 +1,5 @@
+<?php $pageTitle = $pageTitle ?? 'natnat'; ?>
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title><?= e($pageTitle) ?> · natnat</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet"><link href="style.css" rel="stylesheet"></head><body>
+<header class="site-header"><div class="container header-inner"><a class="brand" href="index.php">natnat<i>.</i></a><form class="search-form" action="index.php" method="get"><input name="q" placeholder="Cari benda yang kamu suka" value="<?= e($_GET['q'] ?? '') ?>" aria-label="Cari produk"><button aria-label="Cari">⌕</button></form><nav class="header-nav"><a href="admin.php">Admin</a><a class="cart-link" href="keranjang.php">Keranjang <span><?= cart_count() ?></span></a></nav></div></header>
+<main>
